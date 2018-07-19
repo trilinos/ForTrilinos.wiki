@@ -65,7 +65,7 @@ ARGS=(
 cmake "${ARGS[@]}" $EXTRA_ARGS ..
 ```
 
-## ACME/ForTrilinos build on Titan
+## ACME/ForTrilinos build on Titan with the GNU compiler
 Run the following commands to setup the environment:
 ```
 module unload cmake
@@ -205,4 +205,54 @@ ARGS=(
 
 )
 cmake "${ARGS[@]}" EXTRA_ARGS=$@ ..
+```
+
+## ACME/ForTrilinos build on Titan with the PGI compiler
+
+Run the following commands to setup the environment:
+
+```
+module rm PrgEnv-intel
+module rm pgi
+module rm PrgEnv-pgi
+module rm PrgEnv-cray
+module rm PrgEnv-gnu
+module rm PrgEnv-pathscale
+module rm intel
+module rm cray
+module rm pathscale
+module rm cray-libsci
+module rm cray-netcdf
+module rm cray-netcdf-hdf5parallel
+module rm cray-parallel-netcdf
+
+module unload cmake
+module unload hdf5 cray-hdf5
+module unload cray-hdf5-parallel
+module unload netcdf
+module unload python
+module unload cray-shmem
+module unload cray-mpich cray-mpich2
+module unload netcdf-hdf5parallel cray-netcdf-hdf5parallel cray-parallel-netcdf cray-hdf5-parallel
+module unload boost
+module unload dynamic-link
+module unload gcc
+
+module load PrgEnv-pgi
+#module switch pgi pgi/15.3
+module load cray-mpich/7.6.3
+module switch cray-libsci cray-libsci/16.11.1
+module load esmf/5.2.0rp2
+module switch atp atp/2.1.1
+module load cmake3/3.9.0
+module load cray-shmem
+module load cray-hdf5-parallel/1.10.0.3
+module load cray-netcdf-hdf5parallel/4.4.1.1.3
+module load python
+module load boost/1.57.0
+module load acml
+```
+Then, configure using the following script:
+```bash
+WILL FILL IN when its working.
 ```
