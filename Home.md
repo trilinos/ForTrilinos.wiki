@@ -2,9 +2,9 @@ Welcome to the ForTrilinos wiki!
 
 ## ForTrilinos build on Summit (as of Mar 26, 2019)
 Load the following modules:
-gcc 
-netlib-lapack
-cmake
+```shell
+module load gcc netlib-lapack cmake
+```
 
 Generally follow the instruction from [here](https://fortrilinos.readthedocs.io/en/latest/install.html#building-fortrilinos).  You may need to checkout whatever version of Trilinos is in ForTrilinos/docker/trilinos_version. Grab the configure script from [here](https://fortrilinos.readthedocs.io/en/latest/install.html#building-fortrilinos), then
 add the following to the ARGS section:
