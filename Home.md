@@ -6,7 +6,7 @@ gcc
 netlib-lapack
 cmake
 
-Generally follow the instruction from [here] (https://fortrilinos.readthedocs.io/en/latest/install.html#building-fortrilinos).  You may need to checkout whatever version of Trilinos is in ForTrilinos/docker/trilinos_version. Grab the configure script from [here](https://fortrilinos.readthedocs.io/en/latest/install.html#building-fortrilinos), then
+Generally follow the instruction from [here](https://fortrilinos.readthedocs.io/en/latest/install.html#building-fortrilinos).  You may need to checkout whatever version of Trilinos is in ForTrilinos/docker/trilinos_version. Grab the configure script from [here](https://fortrilinos.readthedocs.io/en/latest/install.html#building-fortrilinos), then
 add the following to the ARGS section:
    -D MPI_EXEC=/sw/summit/xalt/1.1.3/bin/jsrun
    -D MPI_EXEC_NUMPROCS_FLAG="-n"
