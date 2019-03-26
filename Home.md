@@ -13,7 +13,7 @@ add the following to the ARGS section:
 -D MPI_EXEC_NUMPROCS_FLAG="-n"
 ```
 
-It should then build OK, and if you get an interactive compute login (e.g. bsub -W 1:00 -nnodes 1 -P MYSUPERAWESOMEPROJECT  -Is /bin/bash), ctest should pass.
+It should then build OK, and if you get an interactive compute login (e.g. `bsub -W 1:00 -nnodes 1 -P MYSUPERAWESOMEPROJECT  -Is /bin/bash`), ctest should pass.
 
 ## Standalone ForTrilinos build on Titan
 Per @mattbement instructions:
